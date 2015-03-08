@@ -73,8 +73,8 @@ You can also combine the style with the range delimiters, eg:
 
 You can also specify a closure in the configuration file to do more advanced calculations, such as the difference in days between two dates. For instance,
 
-    'days' => function($start, $end) { 
-        return $end->diffInDays($start); 
-    },
-
-Note that, if the dates are not valid objects (eg, one or both of the dates is not available), the configuration value `none.calculations` will be returned for any calculation.
+```php
+'days' => function($start, $end) { 
+    return $end->diffInDays($start); 
+},
+```
