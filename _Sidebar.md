@@ -1,5 +1,4 @@
-Table of Contents
------------------
-1. [Home](https://github.com/kumuwai/date-range/wiki)
-1. [DateRange](https://github.com/kumuwai/date-range/wiki/DateRange)
-1. [FormattedCarbon](https://github.com/kumuwai/date-range/wiki/FormattedCarbon)
+####Table of Contents
+1. [Home](Home)
+1. [DateRange](DateRange)
+1. [FormattedCarbon](FormattedCarbon)
