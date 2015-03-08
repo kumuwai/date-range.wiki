@@ -3,4 +3,4 @@
 1. [Installation](Installation)
 1. [DateRange](DateRange)
 1. [FormattedCarbon](FormattedCarbon)
-1. [Example Formats](ExampleFormats)
+1. [Example Formats](Example-Formats)
