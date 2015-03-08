@@ -1,5 +1,3 @@
-Installation
-------------
 Install the package via Composer. Edit your composer.json file to require kumuwai/date-range.
 
     "require": {
