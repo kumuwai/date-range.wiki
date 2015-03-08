@@ -5,5 +5,10 @@ Date Range
 [![Quality Score](https://img.shields.io/scrutinizer/g/kumuwai/date-range.svg)](https://scrutinizer-ci.com/g/kumuwai/date-range)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 
-Conveniently format and use Carbon date ranges
+Conveniently format and use Carbon date ranges.
+
+This package has a few components:
+
+[DateRange](https://github.com/kumuwai/date-range/wiki/DateRange)
+[FormattedCarbon](https://github.com/kumuwai/date-range/wiki/FormattedCarbon)
 
