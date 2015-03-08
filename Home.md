@@ -9,6 +9,6 @@ Conveniently format and use Carbon date ranges.
 
 This package has a few components:
 
-[DateRange](https://github.com/kumuwai/date-range/wiki/DateRange)
-[FormattedCarbon](https://github.com/kumuwai/date-range/wiki/FormattedCarbon)
+* [DateRange](https://github.com/kumuwai/date-range/wiki/DateRange)
+* [FormattedCarbon](https://github.com/kumuwai/date-range/wiki/FormattedCarbon)
 
